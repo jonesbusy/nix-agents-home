@@ -12,7 +12,7 @@
     pi.url = "github:earendil-works/pi/v1.10.0";
 
     opencode = {
-      url = "github:anomalyco/opencode/v2.6.4";
+      url = "github:anomalyco/opencode/v2.6.6";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
